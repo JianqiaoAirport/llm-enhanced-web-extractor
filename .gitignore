@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE / OS
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Environment & Secrets
+.env
+*.env
+!my_env.env
+
+# Logs
+*.log
+logs/
+nohup.out
+
+# Output data (large files)
+output_liu/
+tmp/
+
+# Dataset & Output — distributed as zip
+datasets/
+output/
+*.txt~
+*.zip
+!dataset_*.zip
+!output*.zip
+
+# Jupyter checkpoint metadata
+*-checkpoint*

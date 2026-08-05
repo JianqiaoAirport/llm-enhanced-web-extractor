@@ -1,0 +1,11 @@
+trafilatura
+justext
+newspaper3k
+goose3
+openai>=1.0.0
+tqdm
+nltk
+python-dotenv
+rouge_score
+beautifulsoup4
+transformers
